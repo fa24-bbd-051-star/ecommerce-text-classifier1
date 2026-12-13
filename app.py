@@ -12,8 +12,8 @@ import streamlit as st
 from text_utils import clean_text
 
 BASE = Path(__file__).parent
-MODELS = BASE / "models"
-OUTPUTS = BASE / "outputs"
+MODELS = BASE 
+OUTPUTS = BASE 
 
 ICONS = {"Books": "📚", "Electronics": "🔌", "Household": "🏠",
          "Clothing & Accessories": "👕"}
