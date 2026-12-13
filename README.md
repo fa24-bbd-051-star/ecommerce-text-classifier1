@@ -6,7 +6,7 @@ Mishaym Iqbal | FA24-BD-051 | Section A
 Given a product title/description, the app predicts its category:
 **Electronics, Household, Books, Clothing & Accessories** and shows the probability of every class.
 
-- **Live app:** _add your Streamlit Community Cloud link here_
+- **Live app:** https://ecommerce-text-classifier1-kfxyy3g3fbx2kwyah8thcj.streamlit.app/
 - **Dataset:** Gautam (2019), *E commerce text dataset (version 2)*, Zenodo - https://doi.org/10.5281/zenodo.3355823
   (Kaggle copy: https://www.kaggle.com/datasets/saurabhshahane/ecommerce-text-classification)
 - **Input column:** `text`  **Target column:** `label` (4 classes, CSV has no header)
