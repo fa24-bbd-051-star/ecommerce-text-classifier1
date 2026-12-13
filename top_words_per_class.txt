@@ -1,0 +1,4 @@
+Books: author, book, fishing, guide, action, review, edition, history, pool, books, game, engineering
+Clothing & Accessories: women, men, cotton, girls, sunglasses, boys, bra, wear, socks, fit, boy, girl
+Electronics: camera, laptop, cable, lens, gb, screen, trail, black, hp, binoculars, mount, tripod
+Household: door, home, watt, plastic, kitchen, chair, vacuum, pillow, set, bed, bath, room

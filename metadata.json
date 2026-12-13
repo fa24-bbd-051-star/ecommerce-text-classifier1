@@ -1,0 +1,41 @@
+{
+  "best_model": "Logistic Regression",
+  "classes": [
+    "Books",
+    "Clothing & Accessories",
+    "Electronics",
+    "Household"
+  ],
+  "n_raw_rows": 50425,
+  "n_missing": 1,
+  "n_duplicates": 22622,
+  "n_rows_after_cleaning": 27800,
+  "n_train": 22240,
+  "n_test": 5560,
+  "metrics": {
+    "Multinomial Naive Bayes": {
+      "Accuracy": 0.9495,
+      "Precision (macro)": 0.9524,
+      "Recall (macro)": 0.9477,
+      "F1 (macro)": 0.9498,
+      "F1 (weighted)": 0.9494,
+      "Train time (s)": 0.0974
+    },
+    "Logistic Regression": {
+      "Accuracy": 0.9628,
+      "Precision (macro)": 0.9632,
+      "Recall (macro)": 0.9622,
+      "F1 (macro)": 0.9627,
+      "F1 (weighted)": 0.9627,
+      "Train time (s)": 2.4416
+    },
+    "Linear SVM": {
+      "Accuracy": 0.9621,
+      "Precision (macro)": 0.9633,
+      "Recall (macro)": 0.9603,
+      "F1 (macro)": 0.9618,
+      "F1 (weighted)": 0.962,
+      "Train time (s)": 2.1556
+    }
+  }
+}

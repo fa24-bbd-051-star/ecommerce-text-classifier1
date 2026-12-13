@@ -1,0 +1,10 @@
+                        precision    recall  f1-score   support
+
+                 Books     0.9666    0.9472    0.9568      1251
+Clothing & Accessories     0.9789    0.9824    0.9807      1135
+           Electronics     0.9523    0.9416    0.9469      1061
+             Household     0.9553    0.9702    0.9627      2113
+
+              accuracy                         0.9621      5560
+             macro avg     0.9633    0.9603    0.9618      5560
+          weighted avg     0.9621    0.9621    0.9620      5560
